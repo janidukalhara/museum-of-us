@@ -1,0 +1,765 @@
+{
+  "version": 2,
+  "model": "/models/museum-v2.glb",
+  "coordinateSystem": "Three.js Y-up, forward -Z",
+  "panoramaConvention": "center u=.5 is world -Z; increasing u rotates right",
+  "rooms": [
+    {
+      "id": "hall",
+      "index": -1,
+      "center": [
+        0,
+        1.7,
+        2
+      ],
+      "frames": [
+        {
+          "id": "hall_art_0",
+          "position": [
+            -7.56,
+            3,
+            -4.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-078.webp",
+          "photoId": "special-078"
+        },
+        {
+          "id": "hall_art_1",
+          "position": [
+            -7.56,
+            3,
+            1.1634144591899856e-17
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-084.webp",
+          "photoId": "special-084"
+        },
+        {
+          "id": "hall_art_2",
+          "position": [
+            -7.56,
+            3,
+            4.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-083.webp",
+          "photoId": "special-083"
+        },
+        {
+          "id": "hall_art_3",
+          "position": [
+            7.56,
+            3,
+            -4.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-087.webp",
+          "photoId": "special-087"
+        },
+        {
+          "id": "hall_art_4",
+          "position": [
+            7.56,
+            3,
+            1.1634144591899856e-17
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-080.webp",
+          "photoId": "special-080"
+        },
+        {
+          "id": "hall_art_5",
+          "position": [
+            7.56,
+            3,
+            4.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/special-089.webp",
+          "photoId": "special-089"
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -7.3,
+        "maxZ": 7.3
+      }
+    },
+    {
+      "id": "room0",
+      "index": 0,
+      "center": [
+        0,
+        1.7,
+        -16
+      ],
+      "frames": [
+        {
+          "id": "room0_art_0",
+          "position": [
+            -7.56,
+            3,
+            -20.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-000.webp",
+          "photoId": "year-000"
+        },
+        {
+          "id": "room0_art_1",
+          "position": [
+            -7.56,
+            3,
+            -16.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-003.webp",
+          "photoId": "year-003"
+        },
+        {
+          "id": "room0_art_2",
+          "position": [
+            -7.56,
+            3,
+            -12.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-005.webp",
+          "photoId": "year-005"
+        },
+        {
+          "id": "room0_art_3",
+          "position": [
+            7.56,
+            3,
+            -20.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-008.webp",
+          "photoId": "year-008"
+        },
+        {
+          "id": "room0_art_4",
+          "position": [
+            7.56,
+            3,
+            -16.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-010.webp",
+          "photoId": "year-010"
+        },
+        {
+          "id": "room0_art_5",
+          "position": [
+            7.56,
+            3,
+            -12.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-013.webp",
+          "photoId": "year-013"
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -23.3,
+        "maxZ": -8.7
+      }
+    },
+    {
+      "id": "room1",
+      "index": 1,
+      "center": [
+        0,
+        1.7,
+        -32
+      ],
+      "frames": [
+        {
+          "id": "room1_art_0",
+          "position": [
+            -7.56,
+            3,
+            -36.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-014.webp",
+          "photoId": "year-014"
+        },
+        {
+          "id": "room1_art_1",
+          "position": [
+            -7.56,
+            3,
+            -32.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-018.webp",
+          "photoId": "year-018"
+        },
+        {
+          "id": "room1_art_2",
+          "position": [
+            -7.56,
+            3,
+            -28.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-022.webp",
+          "photoId": "year-022"
+        },
+        {
+          "id": "room1_art_3",
+          "position": [
+            7.56,
+            3,
+            -36.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-027.webp",
+          "photoId": "year-027"
+        },
+        {
+          "id": "room1_art_4",
+          "position": [
+            7.56,
+            3,
+            -32.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-031.webp",
+          "photoId": "year-031"
+        },
+        {
+          "id": "room1_art_5",
+          "position": [
+            7.56,
+            3,
+            -28.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-035.webp",
+          "photoId": "year-035"
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -39.3,
+        "maxZ": -24.7
+      }
+    },
+    {
+      "id": "room2",
+      "index": 2,
+      "center": [
+        0,
+        1.7,
+        -48
+      ],
+      "frames": [
+        {
+          "id": "room2_art_0",
+          "position": [
+            -7.56,
+            3,
+            -52.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-036.webp",
+          "photoId": "year-036"
+        },
+        {
+          "id": "room2_art_1",
+          "position": [
+            -7.56,
+            3,
+            -48.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-039.webp",
+          "photoId": "year-039"
+        },
+        {
+          "id": "room2_art_2",
+          "position": [
+            -7.56,
+            3,
+            -44.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-043.webp",
+          "photoId": "year-043"
+        },
+        {
+          "id": "room2_art_3",
+          "position": [
+            7.56,
+            3,
+            -52.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-046.webp",
+          "photoId": "year-046"
+        },
+        {
+          "id": "room2_art_4",
+          "position": [
+            7.56,
+            3,
+            -48.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-050.webp",
+          "photoId": "year-050"
+        },
+        {
+          "id": "room2_art_5",
+          "position": [
+            7.56,
+            3,
+            -44.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-053.webp",
+          "photoId": "year-053"
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -55.3,
+        "maxZ": -40.7
+      }
+    },
+    {
+      "id": "room3",
+      "index": 3,
+      "center": [
+        0,
+        1.7,
+        -64
+      ],
+      "frames": [
+        {
+          "id": "room3_art_0",
+          "position": [
+            -7.56,
+            3,
+            -68.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-054.webp",
+          "photoId": "year-054"
+        },
+        {
+          "id": "room3_art_1",
+          "position": [
+            -7.56,
+            3,
+            -64.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-059.webp",
+          "photoId": "year-059"
+        },
+        {
+          "id": "room3_art_2",
+          "position": [
+            -7.56,
+            3,
+            -60.0
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-063.webp",
+          "photoId": "year-063"
+        },
+        {
+          "id": "room3_art_3",
+          "position": [
+            7.56,
+            3,
+            -68.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-068.webp",
+          "photoId": "year-068"
+        },
+        {
+          "id": "room3_art_4",
+          "position": [
+            7.56,
+            3,
+            -64.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-072.webp",
+          "photoId": "year-072"
+        },
+        {
+          "id": "room3_art_5",
+          "position": [
+            7.56,
+            3,
+            -60.0
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.2,
+          "height": 2.9,
+          "photoSrc": "/photos/year-077.webp",
+          "photoId": "year-077"
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -71.3,
+        "maxZ": -56.7
+      }
+    },
+    {
+      "id": "theater",
+      "index": 4,
+      "center": [
+        0,
+        1.7,
+        -82
+      ],
+      "frames": [],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -91.3,
+        "maxZ": -72.7
+      }
+    },
+    {
+      "id": "future",
+      "index": 5,
+      "center": [
+        0,
+        1.7,
+        -100
+      ],
+      "frames": [
+        {
+          "id": "dream-wedding",
+          "position": [
+            -7.4,
+            3,
+            -96.5
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.4,
+          "height": 3.6,
+          "photoSrc": "/future/wedding.webp",
+          "label": "Our Wedding Day",
+          "subtitle": "The day we say forever.",
+          "future": true
+        },
+        {
+          "id": "dream-switzerland",
+          "position": [
+            -7.4,
+            3,
+            -103.5
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "width": 2.4,
+          "height": 3.6,
+          "photoSrc": "/future/switzerland.webp",
+          "label": "Switzerland, Together",
+          "subtitle": "Every new view, with you.",
+          "future": true
+        },
+        {
+          "id": "dream-family",
+          "position": [
+            7.4,
+            3,
+            -96.5
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.4,
+          "height": 3.6,
+          "photoSrc": "/future/family.webp",
+          "label": "Our Little Family",
+          "subtitle": "Two little hearts. One home.",
+          "future": true
+        },
+        {
+          "id": "dream-old-together",
+          "position": [
+            7.4,
+            3,
+            -103.5
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "width": 2.4,
+          "height": 3.6,
+          "photoSrc": "/future/old-together.webp",
+          "label": "Growing Old Together",
+          "subtitle": "Still your hand. Still my favourite.",
+          "future": true
+        }
+      ],
+      "bounds": {
+        "minX": -7.2,
+        "maxX": 7.2,
+        "minZ": -107.3,
+        "maxZ": -92.7
+      }
+    }
+  ],
+  "panoramas": {
+    "hall": "/panoramas/hall.jpg",
+    "room0": "/panoramas/room0.jpg",
+    "room1": "/panoramas/room1.jpg",
+    "room2": "/panoramas/room2.jpg",
+    "room3": "/panoramas/room3.jpg",
+    "theater": "/panoramas/theater.jpg",
+    "future": "/panoramas/future.jpg"
+  },
+  "screen": {
+    "id": "CinemaScreen",
+    "position": [
+      -7.46,
+      3.75,
+      -82.0
+    ],
+    "rotation": [
+      0,
+      1.5707963267948966,
+      0
+    ],
+    "width": 9.6,
+    "height": 4.8,
+    "photoSrc": null,
+    "photoId": null
+  },
+  "curtains": {
+    "axis": "z",
+    "left": "CurtainLeft",
+    "right": "CurtainRight",
+    "openScale": 0.06,
+    "outerEdges": [
+      -87.6,
+      -76.4
+    ]
+  },
+  "finalFrame": {
+    "id": "FutureFrame",
+    "position": [
+      0.0,
+      3.7,
+      -107.46000000000001
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "width": 5,
+    "height": 4.7,
+    "photoSrc": null,
+    "photoId": null
+  }
+}
