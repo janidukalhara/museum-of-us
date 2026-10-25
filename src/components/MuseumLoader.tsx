@@ -27,48 +27,42 @@ const sketchRows = Array.from({length: 34}, (_, i) => `${i ? 'L' : 'M'}${i%2 ? 1
 
 export default function MuseumLoader({ ready, onComplete }: { ready: boolean; onComplete: () => void }) {
  const [assetsReady, setAssetsReady] = useState(false);
- const [artReady, setArtReady] = useState(false);
- const [finished, setFinished] = useState(false);
  const [leaving, setLeaving] = useState(false);
- const [slow, setSlow] = useState(false);
  const [reduced] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
- const skip = useRef<HTMLButtonElement>(null);
  const closing = useRef(false);
  const [stage, setStage] = useState('Sketching a little piece of us…');
  useEffect(() => {
-  skip.current?.focus();
   let active = true;
   const images: HTMLImageElement[] = [];
   const preload = (src: string) => new Promise<void>(resolve => {
    const img = new Image(); images.push(img);
    img.onload = img.onerror = () => resolve(); img.src = src;
   });
-  Promise.all([preload('/loader/hands-sketch.webp'),preload('/loader/hands-photo.webp')]).then(() => {
-   if (active) setArtReady(true);
-  });
-  Promise.all([preload('/panoramas/exterior.jpg'),preload('/panoramas/exterior-foreground.webp')]).then(() => {
-   if (active) setAssetsReady(true);
-  });
-  const timeout = setTimeout(() => { if (active) setSlow(true); },10000);
-  return () => { active=false; clearTimeout(timeout); images.forEach(img => {img.onload=null;img.onerror=null;}); };
+  Promise.all([
+   preload('/loader/hands-sketch.webp'), preload('/loader/hands-photo.webp'),
+   preload('/panoramas/exterior.jpg'), preload('/panoramas/exterior-foreground.webp'),
+  ]).then(() => { if (active) setAssetsReady(true); });
+  return () => { active=false; images.forEach(img => {img.onload=null;img.onerror=null;}); };
  }, []);
  useEffect(() => {
-  if (!artReady) return;
-  const ids = [setTimeout(() => setStage('Filling our story with colour…'),reduced ? 0 : 2900),
-   setTimeout(() => {setFinished(true);setStage('Your private museum awaits.');},reduced ? 150 : 6200)];
+  // Count from mounting, not image downloads. The fade is included in seven seconds.
+  const ids = [
+   setTimeout(() => setStage('Filling our story with colour…'), reduced ? 0 : 2900),
+   setTimeout(() => {
+    setStage('Your private museum awaits.');
+    setLeaving(true);
+   }, reduced ? 150 : 6150),
+   setTimeout(onComplete, reduced ? 150 : 7000),
+  ];
   return () => ids.forEach(clearTimeout);
- }, [artReady,reduced]);
- useEffect(() => {
-  if (!finished || !ready || !assetsReady) return;
-  setLeaving(true);
- }, [finished,ready,assetsReady]);
+ }, [onComplete, reduced]);
  useEffect(() => {
   if (!leaving) return;
   const timer=setTimeout(onComplete,reduced ? 0 : 850);
   return () => clearTimeout(timer);
  }, [leaving,onComplete,reduced]);
  const dismiss = () => { if (!closing.current) {closing.current=true;setLeaving(true);} };
- return <section className={`museum-loader ${artReady ? 'is-drawing' : ''} ${leaving ? 'is-leaving' : ''} ${reduced ? 'is-gentle' : ''}`} role="dialog" aria-modal="true" aria-label="Welcome to Janidu and Kaveesha’s museum">
+ return <section className={`museum-loader is-drawing ${leaving ? 'is-leaving' : ''} ${reduced ? 'is-gentle' : ''}`} role="dialog" aria-modal="true" aria-label="Welcome to Janidu and Kaveesha’s museum">
   <div className="loader-halo" aria-hidden="true" />
   <span className="loader-edition">THE MUSEUM OF US <i /> CHAPTER IV</span>
   <div className="loader-composition">
@@ -92,9 +86,9 @@ export default function MuseumLoader({ ready, onComplete }: { ready: boolean; on
    </div>
   </div>
   <div className="loader-bottom">
-   <p role="status">{slow && !(ready && assetsReady) ? 'Taking a little longer. You can continue below.' : stage}</p>
+   <p role="status">{stage}</p>
    <span className={`loader-line ${ready && assetsReady ? 'is-ready' : ''}`} aria-hidden="true"><i /></span>
-   <button ref={skip} onClick={dismiss} className="loader-skip">{slow ? 'Continue to museum' : 'Skip introduction'} <span aria-hidden="true">↗</span></button>
+   <button onClick={dismiss} className="loader-skip">Skip introduction <span aria-hidden="true">↗</span></button>
   </div>
  </section>;
 }
